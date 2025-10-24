@@ -1,0 +1,3 @@
+hello , to play this game you should install gcc compiler to compile the is script 
+after install compiler write this command in your terminale or cmd "gcc x_o.c -o x_o" 
+and enjoy
